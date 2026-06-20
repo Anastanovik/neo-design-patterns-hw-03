@@ -1,0 +1,11 @@
+// TODO: Implement the StripeFactory class
+import { PaymentProviderFactory } from "../../core/PaymentProviderFactory";
+import { PaymentProvider } from "../../core/PaymentProvider";
+import { StripePaymentProvider } from "./StripePaymentProvider";
+
+export class StripeFactory implements PaymentProviderFactory {
+  createPaymentProvider(): PaymentProvider {
+    const provider = new StripePaymentProvider();
+    return provider;
+  }
+}
